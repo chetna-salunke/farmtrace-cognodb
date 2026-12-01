@@ -1,7 +1,5 @@
 # FarmTrace
 
-**Trace every dish back to the farm it grew in — and instantly see what a recall touches.**
-
 <img width="1920" height="1080" alt="Screenshot (802)" src="https://github.com/user-attachments/assets/20444a6b-0451-4b92-b6b7-0a47f41579a9" /> <br/>
 
 <img width="1920" height="1080" alt="Screenshot (803)" src="https://github.com/user-attachments/assets/d2b451a2-aefc-4585-a943-439a2d607a75" /> <br/>
@@ -11,6 +9,7 @@
 <img width="1920" height="1080" alt="Screenshot (805)" src="https://github.com/user-attachments/assets/331000ad-a0f9-4556-b2b3-a14a7714b0f4" /> <br/>
 
 
+**Trace every dish back to the farm it grew in — and instantly see what a recall touches.**
 
 I built this for the Wexa AI take-home assignment. It's a small app for restaurant groups that answers three questions a food-safety manager actually cares about:
 
@@ -165,7 +164,7 @@ Everything lives in `backend/queries.js`, and every single query uses `$paramete
 - **Recall impact** — pick a recall, see exactly which dishes and restaurants it reaches.
 - **Restaurants** — pick a restaurant, see which others share supply risk with it.
 
-Visually I went with a dark, earthy "field ledger" look — moss green, soil brown, parchment, a red for alerts — using Fraunces for headings and Inter for body text. Loading states use skeleton placeholders, empty states explain what to do next, and if something breaks it shows an actual message instead of just failing silently.
+Visually I went with a dark, earthy "field ledger" look — moss green, soil brown, parchment, a red for alerts — using Fraunces for headings and Inter for body text. Loading states use skeleton placeholders, empty states explain what to do next, and if something breaks  (like the database being unreachable)  it shows an actual message instead of just failing silently.
 
 ---
 
