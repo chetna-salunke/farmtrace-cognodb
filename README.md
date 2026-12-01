@@ -165,7 +165,7 @@ Everything lives in `backend/queries.js`, and every single query uses `$paramete
 - **Recall impact** — pick a recall, see exactly which dishes and restaurants it reaches.
 - **Restaurants** — pick a restaurant, see which others share supply risk with it.
 
-Visually I went with a dark, earthy "field ledger" look — moss green, soil brown, parchment, a red for alerts — using Fraunces for headings and Inter for body text. Loading states use skeleton placeholders, empty states explain what to do next, and if something breaks (like the database being unreachable) it shows an actual message instead of just failing silently.
+Visually I went with a dark, earthy "field ledger" look — moss green, soil brown, parchment, a red for alerts — using Fraunces for headings and Inter for body text. Loading states use skeleton placeholders, empty states explain what to do next, and if something breaks it shows an actual message instead of just failing silently.
 
 ---
 
